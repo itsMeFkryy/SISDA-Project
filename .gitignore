@@ -1,0 +1,75 @@
+# =========================
+# GLOBAL IGNORE
+# =========================
+*.log
+*.cache
+*.tmp
+*.temp
+*.pid
+*.seed
+*.env
+.env.*
+!env.example
+.DS_Store
+Thumbs.db
+
+# =========================
+# LARAVEL BACKEND
+# =========================
+
+# Composer dependencies
+/sisda-backend/vendor/
+
+# Environment & keys
+/sisda-backend/.env
+/sisda-backend/.env.backup
+/sisda-backend/storage/*.key
+
+# Laravel storage (cache, logs, views, sessions)
+/sisda-backend/storage/logs/*
+/sisda-backend/storage/framework/cache/*
+/sisda-backend/storage/framework/sessions/*
+/sisda-backend/storage/framework/views/*
+/sisda-backend/storage/debugbar/*
+/sisda-backend/storage/app/public/*
+
+# PHPUnit cache
+/sisda-backend/.phpunit.result.cache
+
+# Laravel IDE helpers
+/sisda-backend/_ide_helper.php
+/sisda-backend/_ide_helper_models.php
+
+# Bootstrap cache
+/sisda-backend/bootstrap/cache/*.php
+/sisda-backend/bootstrap/cache/*.txt
+
+# Node modules if backend uses NPM
+/sisda-backend/node_modules/
+
+# =========================
+# FRONTEND (Vite / React / Vue / etc)
+# =========================
+
+/sisda-frontend/node_modules/
+/sisda-frontend/dist/
+/sisda-frontend/build/
+/sisda-frontend/.vite/
+
+# =========================
+# EDITOR & OS FILES
+# =========================
+
+.idea/
+.vscode/
+*.swp
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# OPTIONAL (JIKA TIDAK MAU PUSH LOCK FILE)
+# =========================
+
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
